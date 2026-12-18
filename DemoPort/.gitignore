@@ -42,3 +42,5 @@ next-env.d.ts
 
 # 게시판 데이터
 /data/
+.vercel
+.env*
